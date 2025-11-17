@@ -1,0 +1,11 @@
+
+.env
+*.local
+*.log
+
+
+Thumbs.db
+.DS_Store
+
+
+vendor/
